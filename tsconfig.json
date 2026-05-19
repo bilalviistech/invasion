@@ -1,0 +1,8 @@
+{
+  "extends": "@react-native/typescript-config",
+  "compilerOptions": {
+    "types": ["jest"]
+  },
+  "include": ["**/*.ts", "**/*.tsx", "App.jsx", "src/components/CustomModal.jsx"],
+  "exclude": ["**/node_modules", "**/Pods"]
+}
