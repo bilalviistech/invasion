@@ -8,6 +8,7 @@ import RoleSelectionScreen from '../screens/auth/RoleSelectionScreen';
 import EventCodeScreen from '../screens/auth/EventCodeScreen';
 import RoleVerifiedScreen from '../screens/auth/RoleVerifiedScreen';
 import ReportIncidentScreen from '../screens/auth/ReportIncidentScreen';
+import SettingsScreen from '../screens/auth/SettingsScreen';
 
 const Stack = createNativeStackNavigator();
 
@@ -31,6 +32,7 @@ export default function AuthStack() {
       <Stack.Screen name="EventCodeScreen" component={EventCodeScreen} />
       <Stack.Screen name="RoleVerifiedScreen" component={RoleVerifiedScreen} />
       <Stack.Screen name="ReportIncidentScreen" component={ReportIncidentScreen} />
+      <Stack.Screen name="Settings" component={SettingsScreen} />
     </Stack.Navigator>
   );
 }
